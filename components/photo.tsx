@@ -3,7 +3,7 @@ import Image from 'next/image';
 // Nimra's edited photos (public/images/nimra, 4:5 WebP). C-versions work in both themes; B-versions
 // come as a -B-dark/-B-light pair and swap with the theme in CSS, so there's no flash or layout shift.
 export const photos={
- portrait:{src:'p1-portrait-C-recommended',alt:'Nimra Zahid, International Relations researcher and educator, seated on a park bench',position:'50% 28%'},
+ portrait:{src:'p1-portrait-C-recommended',alt:'Nimra Zahid, International Relations researcher and educator, in a green sweater by a train window',position:'50% 28%'},
  portraitB:{src:'p1-portrait-B',alt:'Nimra Zahid',position:'50% 30%',pair:true},
  teaching:{src:'p2-teaching-C-recommended',alt:'Nimra Zahid seated on a green park bench under autumn trees',position:'55% 30%'},
  contact:{src:'p3-research-C-recommended',alt:'Nimra Zahid seated on stone steps in a modern city square',position:'50% 22%'},
